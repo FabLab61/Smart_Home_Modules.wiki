@@ -1,6 +1,4 @@
-<p align="center">
-
-<a href="/FabLab61/Smart_Home_Modules/wiki/Описание">Описание</a>
-
-
-</p>
+# [Описание](/FabLab61/Smart_Home_Modules/wiki/Описание)
+# [Возможности](/FabLab61/Smart_Home_Modules/wiki/Возможности)
+# [Стоимость](/FabLab61/Smart_Home_Modules/wiki/Стоимость)
+# [Разработка](/FabLab61/Smart_Home_Modules/wiki/Разработка)
